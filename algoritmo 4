@@ -1,0 +1,11 @@
+Algoritmo Energia_Einstein
+   Definir e,m,c Como Real;
+   Escribir "masa en kg";
+   Leer m;
+   c<-3*10^8;
+   Si m<0 Entonces 
+      Escribir "Valor no es valido";
+   SiNo
+      E<-m*c^2;
+      Escribir "La energia es",E;
+FinAlgoritmo
